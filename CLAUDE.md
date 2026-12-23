@@ -178,3 +178,9 @@ npm test -- -t "should route session_start event"
 ### n8n Development Mode
 
 When running `npm run dev`, the n8n CLI starts a local n8n instance with your node loaded. This allows testing the node in a real n8n environment before publishing.
+
+## Dependency updates (Renovate)
+
+Renovate merges its PRs, including major updates, automatically in its evening merge window once CI is green. This does not publish a release; a new version is only published after a version bump. Failed CI runs of Renovate PRs are posted to Slack (`#q-fighters-renovate`) via the repository secret `SLACK_RENOVATE_WEBHOOK_URL`.
+
+`package-lock.json` intentionally contains no `resolved` URLs (see `.npmrc`): Renovate resolves packages through an internal registry that GitHub-hosted runners and external contributors cannot reach.
