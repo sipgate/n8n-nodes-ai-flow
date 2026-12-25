@@ -42,7 +42,7 @@
 	"devDependencies": {
 		"@n8n/node-cli": "*",
 		"@types/jest": "^30.0.0",
-		"eslint": "9.39.5",
+		"eslint": "10.17.0",
 		"jest": "^30.0.0",
 		"prettier": "3.10.3",
 		"release-it": "^20.0.1",
