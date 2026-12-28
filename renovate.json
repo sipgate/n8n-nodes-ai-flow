@@ -25,6 +25,11 @@
       "description": "Track-downgrade guard: when current is rc-track, do not propose alpha-, beta-, or milestone-track upgrades",
       "matchCurrentVersion": "/[-.](rc|cr)/i",
       "allowedVersions": "!/[-.](alpha|a\\d|beta|b\\d|M\\d)/i"
+    },
+    {
+      "description": "TypeScript 7.0.0 to 7.1.2 breaks ts-jest (peer typescript <7) and typescript-eslint from @n8n/node-cli (peer typescript <6.1.0): tests and lint crash on load. Newer versions are proposed and tested as usual.",
+      "matchPackageNames": ["typescript"],
+      "allowedVersions": "<7.0.0 || >7.1.2"
     }
   ]
 }

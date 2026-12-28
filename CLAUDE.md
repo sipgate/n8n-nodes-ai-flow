@@ -175,9 +175,13 @@ npm test -- AiFlowAction
 npm test -- -t "should route session_start event"
 ```
 
+### Lint Exceptions
+
+The package uses n8n strict mode (`n8n.strict` in `package.json`), which forbids changes to `eslint.config.mjs`. Where a rule would require changing the published nodes' behavior or parameters, use an inline `eslint-disable-next-line` for that single rule with a reason.
+
 ### n8n Development Mode
 
-When running `npm run dev`, the n8n CLI starts a local n8n instance with your node loaded. This allows testing the node in a real n8n environment before publishing.
+`npm run dev` starts n8n in a container with your node loaded, so Docker or Podman must be running. To use an n8n instance you started yourself, start it with `N8N_DEV_RELOAD=true` and `N8N_USER_FOLDER=~/.n8n-node-cli`, then run `npm run dev -- --external-n8n`. This allows testing the node in a real n8n environment before publishing.
 
 ## Dependency updates (Renovate)
 

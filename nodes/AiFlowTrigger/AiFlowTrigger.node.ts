@@ -8,6 +8,7 @@ import type {
 } from 'n8n-workflow';
 import { NodeConnectionTypes } from 'n8n-workflow';
 
+// eslint-disable-next-line @n8n/community-nodes/webhook-lifecycle-complete -- users enter the webhook URL in AI Flow themselves, so there is nothing to register
 export class AiFlowTrigger implements INodeType {
 	description: INodeTypeDescription = {
 		displayName: 'sipgate AI Flow Trigger',
@@ -43,6 +44,7 @@ export class AiFlowTrigger implements INodeType {
 			'DTMF Received',
 			'SMS Failed',
 		],
+		// eslint-disable-next-line @n8n/community-nodes/node-usable-as-tool -- removing it would drop the generated tool variant that saved workflows may reference
 		usableAsTool: true,
 		webhooks: [
 			{

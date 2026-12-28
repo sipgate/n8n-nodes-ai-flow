@@ -23,6 +23,7 @@ export class AiFlowAction implements INodeType {
 		outputs: [],
 		usableAsTool: true,
 		properties: [
+			// eslint-disable-next-line @n8n/community-nodes/resource-operation-pattern -- all operations act on the same call; a resource would only add a parameter to the published node
 			{
 				displayName: 'Operation',
 				name: 'operation',
@@ -984,6 +985,7 @@ export class AiFlowAction implements INodeType {
 						pairedItem: i,
 					});
 				} else {
+					// eslint-disable-next-line @n8n/community-nodes/require-node-api-error -- own errors are already NodeOperationErrors; wrapping n8n errors (e.g. from expressions) would change what existing workflows see
 					throw error;
 				}
 			}

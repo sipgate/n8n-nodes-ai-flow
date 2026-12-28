@@ -314,6 +314,8 @@ npm run test:coverage
 
 ## Development
 
+Development requires Node.js 26.
+
 ### Building the Node
 
 ```bash
@@ -321,6 +323,8 @@ npm run build
 ```
 
 ### Running in Development Mode
+
+Requires Docker or Podman, because n8n runs in a container.
 
 ```bash
 npm run dev
