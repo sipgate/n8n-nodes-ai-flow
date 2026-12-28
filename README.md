@@ -361,3 +361,5 @@ MIT
 ## Author
 
 sipgate GmbH (aiflow@sipgate.de)
+
+Maintained by the sipgate team Q-Fighters.
